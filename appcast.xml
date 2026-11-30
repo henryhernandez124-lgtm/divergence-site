@@ -4,6 +4,21 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Sun, 29 Nov 2026 19:40:41 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>144</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code d296a83d.</p>
+<ul>
+<li><strong>Unlock this Mac from your other devices.</strong> In Settings, Sharing, "Unlock this Mac", choose which of your paired devices may type at this Mac's lock screen during a session. You still type the Mac's password yourself; Divergence never stores it. Allowing or removing a device takes an administrator's password on this Mac.</li>
+<li><strong>The picture no longer freezes when the Mac's display would sleep.</strong> A Mac you are connected to now keeps its display awake for the whole session.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-144/Divergence-1.5.1-144.dmg" length="13031911" type="application/octet-stream" sparkle:edSignature="G30kRUATLp70/fHn10wCvtTOgmPrluiwBPjzGbIitM4ptAf50HQDAHVdD1ohD5Fzs1AGTUAu7MAzGzkOu3o0Dw=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Sat, 28 Nov 2026 14:02:05 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>143</sparkle:version>
@@ -32,22 +47,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-142/Divergence-1.5.1-142.dmg" length="12679227" type="application/octet-stream" sparkle:edSignature="hXIqXBhfm2XttT5nLvLBoEVrruTA6IyvxZRH1H3MdwgnqYRZ/nM1EcJ2TYd4Sz1T2ys6D2XBgyALkIP0dmctDw=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Fri, 27 Nov 2026 12:29:47 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>141</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code b4a6e5d9.</p>
-<ul>
-<li><strong>See when a Mac is asleep.</strong> A Mac running this version tells your other devices when it goes to sleep: its tile reads "Asleep" until it wakes.</li>
-<li><strong>Know when your input is paused.</strong> When a password field on the Mac you're controlling turns on Secure Input, Divergence now tells you that your typing and clicks are paused, and why.</li>
-<li><strong>A signed-out Mac stays on its own network.</strong> A Mac signed out of Divergence can only be reached from its own network, and its Settings say so. Sign back in and its pairings are still there.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-141/Divergence-1.5.1-141.dmg" length="12666704" type="application/octet-stream" sparkle:edSignature="C3knTjp9sY9brmO4XVcb7UwFVpgI8s7k2LkLTV3W4ruZRixl3WVDel8j8udJQpPjmTagOtYcNn6lVBvAgPfyDw=="/>
         </item>
     </channel>
 </rss>
