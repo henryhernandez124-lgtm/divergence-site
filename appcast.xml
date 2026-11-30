@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Mon, 30 Nov 2026 15:03:17 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>145</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code c6135711.</p>
+<ul>
+<li><strong>One pointer when a Mac views a Mac.</strong> The pointer now moves with your own mouse at once and takes the shape the other Mac shows: the text cursor, the hand over a link, the resize arrows. It used to be drawn into the picture as well, a moment behind your mouse. The viewing Mac needs this version or a recent one; others still see the pointer in the picture.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-145/Divergence-1.5.1-145.dmg" length="13108987" type="application/octet-stream" sparkle:edSignature="GjaaviYxSDt3aPPKX6xK/MGmVuK/hxCTZwcd/rzppMHvg6aBbMjauTj8yPe/NuVxHP0bD7oDD6NSgsQ1TjKoAQ=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Sun, 29 Nov 2026 19:40:41 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>144</sparkle:version>
@@ -31,22 +45,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-143/Divergence-1.5.1-143.dmg" length="12787701" type="application/octet-stream" sparkle:edSignature="m6Ro6R2F0WNHbuxuruP36FlqPNlR2XF/aW+WLX+26hiQOFPQBtvJNAyQ8hTg2bOwzDP31pwE8sMQN91E1AhoCw=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Fri, 27 Nov 2026 20:22:31 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>142</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 955ead51.</p>
-<ul>
-<li><strong>Back online faster after sleep.</strong> When a Mac running this version wakes, your other devices see it online again within a few seconds.</li>
-<li><strong>A cleaner quit.</strong> Quitting Divergence now closes its connection cleanly before the app exits.</li>
-<li><strong>Smoother audio from a Windows PC.</strong> When a Windows PC's sound stops and starts again, the audio on this Mac now picks up smoothly, with no extra delay. This is ready ahead of the next Windows release.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-142/Divergence-1.5.1-142.dmg" length="12679227" type="application/octet-stream" sparkle:edSignature="hXIqXBhfm2XttT5nLvLBoEVrruTA6IyvxZRH1H3MdwgnqYRZ/nM1EcJ2TYd4Sz1T2ys6D2XBgyALkIP0dmctDw=="/>
         </item>
     </channel>
 </rss>
