@@ -38,6 +38,14 @@
     <description>Update feed for the Divergence Windows beta.</description>
     <language>en</language>
     <item>
+      <title>Divergence 1.0.1137.0</title>
+      <pubDate>Mon, 30 Nov 2026 17:36:31 +0000</pubDate>
+      <sparkle:version>1.0.1137.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.1137.0</sparkle:shortVersionString>
+      <description><![CDATA[When a frame is lost on its way to your Mac, the PC now repairs the picture from one your Mac has confirmed it received, instead of sending a stream of full-screen refreshes. PCs without an NVIDIA graphics card follow the same rule, so one lost frame no longer leaves the picture damaged until the next loss. System audio is captured before the PC's volume and mute: turn the PC down or mute it in the room and your Mac still hears it at full level. An app muted in Windows' Volume Mixer stays silent on your Mac too.]]></description>
+      <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/win-1.0.1137.0/DivergenceBetaSetup-50889f2.exe" length="29834384" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="hKj9Ntfb2Am0HuQowSVRItRIHL8v/WWwaWnQzPFA6SfpBivzq3455j3T3iZfUQosPi6qT05Gm9NZYiMTwjwpAw==" sparkle:installerArguments="/SILENT" />
+    </item>
+    <item>
       <title>Divergence 1.0.1078.0</title>
       <pubDate>Mon, 23 Nov 2026 19:19:11 +0000</pubDate>
       <sparkle:version>1.0.1078.0</sparkle:version>
