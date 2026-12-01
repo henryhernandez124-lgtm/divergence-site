@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Tue, 01 Dec 2026 14:20:07 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>149</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code ec5a2496.</p>
+<ul>
+<li>Two Macs can now connect directly over IPv6 when the usual direct connection is blocked, as on many public Wi-Fi networks.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-149/Divergence-1.5.1-149.dmg" length="13094108" type="application/octet-stream" sparkle:edSignature="McZ2l1JoGbjTQgwUkcYaUVQTePFJWa+ha1HRevU0oG0cSKUvqLfBRycAUZnWQCvluhW5F097aShlf8y96zSGAQ=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Tue, 01 Dec 2026 00:22:25 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>148</sparkle:version>
@@ -29,21 +43,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-145/Divergence-1.5.1-145.dmg" length="13108987" type="application/octet-stream" sparkle:edSignature="GjaaviYxSDt3aPPKX6xK/MGmVuK/hxCTZwcd/rzppMHvg6aBbMjauTj8yPe/NuVxHP0bD7oDD6NSgsQ1TjKoAQ=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Sun, 29 Nov 2026 19:40:41 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>144</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code d296a83d.</p>
-<ul>
-<li><strong>Unlock this Mac from your other devices.</strong> In Settings, Sharing, "Unlock this Mac", choose which of your paired devices may type at this Mac's lock screen during a session. You still type the Mac's password yourself; Divergence never stores it. Allowing or removing a device takes an administrator's password on this Mac.</li>
-<li><strong>The picture no longer freezes when the Mac's display would sleep.</strong> A Mac you are connected to now keeps its display awake for the whole session.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-144/Divergence-1.5.1-144.dmg" length="13031911" type="application/octet-stream" sparkle:edSignature="G30kRUATLp70/fHn10wCvtTOgmPrluiwBPjzGbIitM4ptAf50HQDAHVdD1ohD5Fzs1AGTUAu7MAzGzkOu3o0Dw=="/>
         </item>
     </channel>
 </rss>
