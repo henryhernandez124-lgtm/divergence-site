@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Tue, 01 Dec 2026 00:22:25 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>148</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 09225ec2.</p>
+<ul>
+<li><strong>End a session from the Mac you're sharing.</strong> Stop Sharing in the menu bar, or End Session in Divergence's Dock menu, now ends the session on both computers, and the other computer says who ended it. Divergence keeps running, so you can connect again later without touching that Mac.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-148/Divergence-1.5.1-148.dmg" length="13092790" type="application/octet-stream" sparkle:edSignature="fZrKQ1e2f4ngiHMA3bv4VlreQij14jK7qD4bIv2ayqHVynvhkG1rYxVsTxPE68mTlq6xGY0KDIeTBjfPCWtSBA=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Mon, 30 Nov 2026 15:03:17 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>145</sparkle:version>
@@ -30,21 +44,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-144/Divergence-1.5.1-144.dmg" length="13031911" type="application/octet-stream" sparkle:edSignature="G30kRUATLp70/fHn10wCvtTOgmPrluiwBPjzGbIitM4ptAf50HQDAHVdD1ohD5Fzs1AGTUAu7MAzGzkOu3o0Dw=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Sat, 28 Nov 2026 14:02:05 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>143</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 45401ddf.</p>
-<ul>
-<li><strong>More connections go direct on networks with IPv6.</strong> When this Mac connects to a Windows PC and both networks have IPv6, the connection can now go direct over IPv6 instead of through the relay. This is ready ahead of the next Windows release.</li>
-<li><strong>Steadier direct connections on Wi-Fi.</strong> When your Wi-Fi signal changes, Divergence no longer starts its direct connection over.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-143/Divergence-1.5.1-143.dmg" length="12787701" type="application/octet-stream" sparkle:edSignature="m6Ro6R2F0WNHbuxuruP36FlqPNlR2XF/aW+WLX+26hiQOFPQBtvJNAyQ8hTg2bOwzDP31pwE8sMQN91E1AhoCw=="/>
         </item>
     </channel>
 </rss>
