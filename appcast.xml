@@ -4,6 +4,22 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Tue, 01 Dec 2026 21:33:08 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>150</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 41b83096.</p>
+<ul>
+<li>In full screen, swipe between the other computer's displays with the same trackpad swipe you use to move between full-screen apps. Option-Command-Arrow still works too. The first time, Divergence asks for permission so the swipe reaches the other computer.</li>
+<li>Switching displays is faster, and on a Mac you're connected to, every switch now lands instead of saying it didn't take.</li>
+<li>The new display slides in from the side you swiped toward, or appears instantly with Reduce Motion on.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-150/Divergence-1.5.1-150.dmg" length="13152715" type="application/octet-stream" sparkle:edSignature="YAt5dxR9IlPR2VUIU/fnrEYjsyS74XXoYpkn//s3xRKiyMD1BNlWsN0wl7x2juSRYLiZD+d8vbVZoVrVPN/hAg=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Tue, 01 Dec 2026 14:20:07 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>149</sparkle:version>
@@ -29,20 +45,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-148/Divergence-1.5.1-148.dmg" length="13092790" type="application/octet-stream" sparkle:edSignature="fZrKQ1e2f4ngiHMA3bv4VlreQij14jK7qD4bIv2ayqHVynvhkG1rYxVsTxPE68mTlq6xGY0KDIeTBjfPCWtSBA=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 30 Nov 2026 15:03:17 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>145</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code c6135711.</p>
-<ul>
-<li><strong>One pointer when a Mac views a Mac.</strong> The pointer now moves with your own mouse at once and takes the shape the other Mac shows: the text cursor, the hand over a link, the resize arrows. It used to be drawn into the picture as well, a moment behind your mouse. The viewing Mac needs this version or a recent one; others still see the pointer in the picture.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-145/Divergence-1.5.1-145.dmg" length="13108987" type="application/octet-stream" sparkle:edSignature="GjaaviYxSDt3aPPKX6xK/MGmVuK/hxCTZwcd/rzppMHvg6aBbMjauTj8yPe/NuVxHP0bD7oDD6NSgsQ1TjKoAQ=="/>
         </item>
     </channel>
 </rss>
