@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Thu, 03 Dec 2026 13:14:30 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>155</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 29f92bcc.</p>
+<ul>
+<li>Divergence now sends session statistics: how long sessions last, on which platform and build. They are linked to your account only by a one-way code, with no IP addresses or locations. You can turn this off in Settings. <a href="https://divergenceapp.com/privacy/#usage">Privacy policy</a></li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-155/Divergence-1.5.1-155.dmg" length="13282074" type="application/octet-stream" sparkle:edSignature="53IVTy0MTIrt4B5ey3qJgUCOMmruCsTvMq2wBU5G2z5R3mV39RVku5z4v0b6+FrSUWrKRqovkL/T8uW0wIkrCA=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Thu, 03 Dec 2026 00:01:53 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>154</sparkle:version>
@@ -33,20 +47,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-150/Divergence-1.5.1-150.dmg" length="13152715" type="application/octet-stream" sparkle:edSignature="YAt5dxR9IlPR2VUIU/fnrEYjsyS74XXoYpkn//s3xRKiyMD1BNlWsN0wl7x2juSRYLiZD+d8vbVZoVrVPN/hAg=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Tue, 01 Dec 2026 14:20:07 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>149</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code ec5a2496.</p>
-<ul>
-<li>Two Macs can now connect directly over IPv6 when the usual direct connection is blocked, as on many public Wi-Fi networks.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-149/Divergence-1.5.1-149.dmg" length="13094108" type="application/octet-stream" sparkle:edSignature="McZ2l1JoGbjTQgwUkcYaUVQTePFJWa+ha1HRevU0oG0cSKUvqLfBRycAUZnWQCvluhW5F097aShlf8y96zSGAQ=="/>
         </item>
     </channel>
 </rss>
