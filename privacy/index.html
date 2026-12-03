@@ -152,6 +152,16 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p><strong>How long we keep it.</strong> Our server stores each summary once, in its usage database, and deletes it 35 days after receiving it. Our server's logs record only how many summaries arrived. The daily record of which coded accounts were active, and the session codes, are deleted after 35 days. After that we keep only totals, such as "120 accounts on Mac, version 1.5.1, held 300 sessions on this day", which are not linked to any account.</p>
 <p><strong>Summaries not yet sent.</strong> If a summary cannot be sent when a session ends, the app keeps it on your device and sends it the next time you open the app while signed in. A summary older than 30 days is deleted unsent. Signing out, or turning off Share usage statistics, deletes any summaries not yet sent.</p>
 <p>If you are not signed in, no summary is sent.</p>
+<h3 id="crash">Crash reports from the Mac app</h3>
+<p>If the Divergence app for Mac crashes or hits a serious error, it sends a crash report to Sentry, a crash-reporting service run by Functional Software, Inc., which stores it in the United States. This is on unless you turn it off: in the app, open Settings, then General, and turn off <strong>Send crash reports</strong>. Turning it off stops new reports at once; a report already waiting on your Mac may still be sent once.</p>
+<p>A crash report contains:</p>
+<ul>
+<li>where in the app's code the crash or error happened, and the app's recent internal steps, with network addresses and identifiers removed;</li>
+<li>the app's version, the macOS version, and your Mac's model, processor type, memory size, and language and region settings;</li>
+<li>a random code for your installation of the app, which changes every 30 days. The app also uses this code to group its reports on how connections were set up.</li>
+</ul>
+<p>A crash report does not contain your name, your email address, your account, your IP address or a hardware identifier of your Mac. Sentry receives your IP address when the report arrives, as with any internet connection; we have set Sentry not to store it, and to discard the location it would otherwise derive from it.</p>
+<p>We use crash reports only to find and fix problems in Divergence. Sentry keeps each crash report for up to 90 days and then deletes it. The iPad app does not send crash reports.</p>
 
 <h2 id="infouse">2. How Do We Process Your Information?</h2>
 <p><strong><em>In Short: We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We process the personal information for the following purposes listed below. We may also process your information for other purposes only with your prior explicit consent.</em></strong></p>
@@ -238,7 +248,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <table>
 <thead><tr><th>Category</th><th>Examples</th><th>Collected</th></tr></thead>
 <tbody>
-<tr><td>A. Identifiers</td><td>Contact details, such as real name, alias, postal address, telephone or mobile contact number, unique personal identifier, online identifier, Internet Protocol address, email address, and account name</td><td>NO</td></tr>
+<tr><td>A. Identifiers</td><td>Contact details, such as real name, alias, postal address, telephone or mobile contact number, unique personal identifier, online identifier, Internet Protocol address, email address, and account name</td><td>YES</td></tr>
 <tr><td>B. Personal information as defined in the California Customer Records statute</td><td>Name, contact information, education, employment, employment history, and financial information</td><td>NO</td></tr>
 <tr><td>C. Protected classification characteristics under state or federal law</td><td>Gender, age, date of birth, race and ethnicity, national origin, marital status, and other demographic data</td><td>NO</td></tr>
 <tr><td>D. Commercial information</td><td>Transaction information, purchase history, financial details, and payment information</td><td>NO</td></tr>
