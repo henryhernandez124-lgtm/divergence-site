@@ -4,6 +4,22 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Thu, 03 Dec 2026 00:01:53 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>154</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 3f243d2e.</p>
+<ul>
+<li>Permissions now open in Divergence's own Settings, in front, from the welcome screen, the menu, the Dock and the Sharing card. Each permission has a link straight to where macOS grants it, and updates the moment you come back.</li>
+<li>Letting your devices type and click on this Mac is now one Accessibility switch. If you connect to a Mac that hasn't allowed control yet, Divergence tells you.</li>
+<li>Divergence no longer asks for your location, and no longer asks whether to check for updates: it checks on its own and still asks before installing.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-154/Divergence-1.5.1-154.dmg" length="13211003" type="application/octet-stream" sparkle:edSignature="3czPpemmSDXqsec+nyxR+xnguBqgFCzJAa2Xmbr1K/SfYmczxqug2Ccc/B/LPUz/t5mb8+GccMsRq5mcRLeFBQ=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Tue, 01 Dec 2026 21:33:08 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>150</sparkle:version>
@@ -31,20 +47,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-149/Divergence-1.5.1-149.dmg" length="13094108" type="application/octet-stream" sparkle:edSignature="McZ2l1JoGbjTQgwUkcYaUVQTePFJWa+ha1HRevU0oG0cSKUvqLfBRycAUZnWQCvluhW5F097aShlf8y96zSGAQ=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Tue, 01 Dec 2026 00:22:25 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>148</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 09225ec2.</p>
-<ul>
-<li><strong>End a session from the Mac you're sharing.</strong> Stop Sharing in the menu bar, or End Session in Divergence's Dock menu, now ends the session on both computers, and the other computer says who ended it. Divergence keeps running, so you can connect again later without touching that Mac.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-148/Divergence-1.5.1-148.dmg" length="13092790" type="application/octet-stream" sparkle:edSignature="fZrKQ1e2f4ngiHMA3bv4VlreQij14jK7qD4bIv2ayqHVynvhkG1rYxVsTxPE68mTlq6xGY0KDIeTBjfPCWtSBA=="/>
         </item>
     </channel>
 </rss>
