@@ -84,7 +84,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <main class="legal">
 <div class="wrap">
 <h1>Privacy Policy</h1>
-<div class="updated">Last updated November 23, 2026</div>
+<div class="updated">Last updated December 3, 2026</div>
 
 <p>This Privacy Notice for HDZ Capital Group LLC (doing business as Divergence) ("<strong>we</strong>," "<strong>us</strong>," or "<strong>our</strong>"), describes how and why we might access, collect, store, use, and/or share ("<strong>process</strong>") your personal information when you use our services ("<strong>Services</strong>"), including when you:</p>
 <ul>
@@ -134,12 +134,31 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p><strong>Sensitive Information.</strong> We do not process sensitive information.</p>
 <p>All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.</p>
 <p><strong>Connection region.</strong> When the Divergence app reports how a connection between your devices was set up, our server derives a coarse region, such as "Europe" or "South America", from the address the report connects from. We use it for capacity planning, and we do not store the address with the report. <a href="https://db-ip.com">IP Geolocation by DB-IP</a></p>
+<h3 id="usage">Usage information from the app</h3>
+<p>When you are signed in, the Divergence app sends our server a short summary of each session when the session ends. Both the device sharing its screen and the device viewing it send one. This is on unless you turn it off: in the app, open Settings, then General, and turn off <strong>Share usage statistics</strong>. When it is off, the app sends no summaries, keeps none on your device, and deletes any it has not yet sent.</p>
+<p>A summary says:</p>
+<ul>
+<li>when the session started and ended, and how long it lasted;</li>
+<li>whether the device was sharing its screen or viewing another;</li>
+<li>the type of device (Mac, iPad or Windows) and the version of the app;</li>
+<li>how the devices were connected: on the same local network, through our relay server, or directly over the internet;</li>
+<li>how the session ended, for example that you disconnected, that the other device ended it, or that the connection was lost;</li>
+<li>a random session code. Both devices in a session send the same code, so we count the session once. It cannot be used to read or recover anything sent in the session.</li>
+</ul>
+<p><strong>Both devices report.</strong> If you connect to a computer that belongs to someone else, your device and theirs each send a summary of the same session, each under its own account and each by its own setting.</p>
+<p><strong>Your account.</strong> A summary is linked to your account only through a one-way code that our server computes from your account identifier, using a secret key that stays on our server. The summary does not contain your name, your email address or your account identifier.</p>
+<p><strong>No IP address or location.</strong> A summary does not include your IP address or your location, and we do not record either with it. Your device's connection to our server necessarily reveals its IP address, as any internet connection does, but our server does not store that address with the summary.</p>
+<p><strong>What we use it for.</strong> We use the summaries to count how many accounts use Divergence each day and each month, how many sessions they hold and for how long, by device type and app version. We do not sell this information or use it for advertising.</p>
+<p><strong>How long we keep it.</strong> Our server stores each summary once, in its usage database, and deletes it 35 days after receiving it. Our server's logs record only how many summaries arrived. The daily record of which coded accounts were active, and the session codes, are deleted after 35 days. After that we keep only totals, such as "120 accounts on Mac, version 1.5.1, held 300 sessions on this day", which are not linked to any account.</p>
+<p><strong>Summaries not yet sent.</strong> If a summary cannot be sent when a session ends, the app keeps it on your device and sends it the next time you open the app while signed in. A summary older than 30 days is deleted unsent. Signing out, or turning off Share usage statistics, deletes any summaries not yet sent.</p>
+<p>If you are not signed in, no summary is sent.</p>
 
 <h2 id="infouse">2. How Do We Process Your Information?</h2>
 <p><strong><em>In Short: We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We process the personal information for the following purposes listed below. We may also process your information for other purposes only with your prior explicit consent.</em></strong></p>
 <p><strong>We process your personal information for a variety of reasons, depending on how you interact with our Services, including:</strong></p>
 <ul>
 <li><strong>To contact you about the beta.</strong> We process the email address you submit through our waitlist form so we can send you updates about the Divergence beta and respond to your inquiries.</li>
+<li><strong>To understand how Divergence is used.</strong> We process the session summaries described in <a href="#usage">Usage information from the app</a> to count how many accounts use Divergence, and how much, by device type and app version.</li>
 <li><strong>To save or protect an individual's vital interest.</strong> We may process your information when necessary to save or protect an individual's vital interest, such as to prevent harm.</li>
 </ul>
 
@@ -149,6 +168,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p>The General Data Protection Regulation (GDPR) and UK GDPR require us to explain the valid legal bases we rely on in order to process your personal information. As such, we may rely on the following legal bases to process your personal information:</p>
 <ul>
 <li><strong>Consent.</strong> We may process your information if you have given us permission (i.e., consent) to use your personal information for a specific purpose. You can withdraw your consent at any time.</li>
+<li><strong>Legitimate Interests.</strong> We may process your information when it is reasonably necessary to achieve our legitimate business interests, such as counting how many accounts use Divergence and how much (see <a href="#usage">Usage information from the app</a>). You can turn this off in the app's Settings at any time.</li>
 <li><strong>Legal Obligations.</strong> We may process your information where we believe it is necessary for compliance with our legal obligations, such as to cooperate with a law enforcement body or regulatory agency, exercise or defend our legal rights, or disclose your information as evidence in litigation in which we are involved.</li>
 <li><strong>Vital Interests.</strong> We may process your information where we believe it is necessary to protect your vital interests or the vital interests of a third party, such as situations involving potential threats to the safety of any person.</li>
 </ul>
@@ -183,6 +203,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <h2 id="inforetain">6. How Long Do We Keep Your Information?</h2>
 <p><em><strong>In Short:</strong> We keep your information for as long as necessary to fulfill the purposes outlined in this Privacy Notice unless otherwise required by law.</em></p>
 <p>We will only keep your personal information for as long as it is necessary for the purposes set out in this Privacy Notice, unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements).</p>
+<p>Session summaries from the app are deleted 35 days after we receive them, as described in <a href="#usage">Usage information from the app</a>.</p>
 <p>When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.</p>
 
 <h2 id="infosafe">7. How Do We Keep Your Information Safe?</h2>
@@ -222,7 +243,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <tr><td>C. Protected classification characteristics under state or federal law</td><td>Gender, age, date of birth, race and ethnicity, national origin, marital status, and other demographic data</td><td>NO</td></tr>
 <tr><td>D. Commercial information</td><td>Transaction information, purchase history, financial details, and payment information</td><td>NO</td></tr>
 <tr><td>E. Biometric information</td><td>Fingerprints and voiceprints</td><td>NO</td></tr>
-<tr><td>F. Internet or other similar network activity</td><td>Browsing history, search history, online behavior, interest data, and interactions with our and other websites, applications, systems, and advertisements</td><td>NO</td></tr>
+<tr><td>F. Internet or other similar network activity</td><td>Browsing history, search history, online behavior, interest data, and interactions with our and other websites, applications, systems, and advertisements</td><td>YES</td></tr>
 <tr><td>G. Geolocation data</td><td>Device location</td><td>NO</td></tr>
 <tr><td>H. Audio, electronic, sensory, or similar information</td><td>Images and audio, video or call recordings created in connection with our business activities</td><td>NO</td></tr>
 <tr><td>I. Professional or employment-related information</td><td>Business contact details in order to provide you our Services at a business level or job title, work history, and professional qualifications if you apply for a job with us</td><td>NO</td></tr>
