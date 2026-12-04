@@ -38,6 +38,14 @@
     <description>Update feed for the Divergence Windows beta.</description>
     <language>en</language>
     <item>
+      <title>Divergence 1.0.1149.0</title>
+      <pubDate>Fri, 04 Dec 2026 01:57:40 +0000</pubDate>
+      <sparkle:version>1.0.1149.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.1149.0</sparkle:shortVersionString>
+      <description><![CDATA[Divergence now keeps its logs in your own user folder, private to you, and caps their size so they no longer grow without limit.]]></description>
+      <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/win-1.0.1149.0/DivergenceBetaSetup-96eeb4d.exe" length="29885224" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="zhlNBtS+7lqVZu1VxNOCkwYOt/VZgTp19/B+TR5SwBaQ+WETToKsQ5TOJ9ullkoVgZzmbWPMZhj9f1PiDCA9Ag==" sparkle:installerArguments="/SILENT" />
+    </item>
+    <item>
       <title>Divergence 1.0.1140.0</title>
       <pubDate>Tue, 01 Dec 2026 17:52:31 +0000</pubDate>
       <sparkle:version>1.0.1140.0</sparkle:version>
