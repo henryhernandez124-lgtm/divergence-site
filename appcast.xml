@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Mon, 07 Dec 2026 11:05:24 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>156</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 29a07194.</p>
+<ul>
+<li>Typing into a password field on a Mac you're controlling no longer freezes the session: clicks and typing go through. macOS's own password prompts accept typing only from a device allowed to unlock that Mac. Clicks always work, so you can always choose Don't Allow.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-156/Divergence-1.5.1-156.dmg" length="13286651" type="application/octet-stream" sparkle:edSignature="OTiobVtkm7yl5herm41xwYBPwkx3gvweFq49BsRJUO+K1CGybwc7ZG+KsQUoE03RqAJfdgPnHu2DzQXTcrknDA=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Thu, 03 Dec 2026 13:14:30 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>155</sparkle:version>
@@ -31,22 +45,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-154/Divergence-1.5.1-154.dmg" length="13211003" type="application/octet-stream" sparkle:edSignature="3czPpemmSDXqsec+nyxR+xnguBqgFCzJAa2Xmbr1K/SfYmczxqug2Ccc/B/LPUz/t5mb8+GccMsRq5mcRLeFBQ=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Tue, 01 Dec 2026 21:33:08 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>150</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 41b83096.</p>
-<ul>
-<li>In full screen, swipe between the other computer's displays with the same trackpad swipe you use to move between full-screen apps. Option-Command-Arrow still works too. The first time, Divergence asks for permission so the swipe reaches the other computer.</li>
-<li>Switching displays is faster, and on a Mac you're connected to, every switch now lands instead of saying it didn't take.</li>
-<li>The new display slides in from the side you swiped toward, or appears instantly with Reduce Motion on.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-150/Divergence-1.5.1-150.dmg" length="13152715" type="application/octet-stream" sparkle:edSignature="YAt5dxR9IlPR2VUIU/fnrEYjsyS74XXoYpkn//s3xRKiyMD1BNlWsN0wl7x2juSRYLiZD+d8vbVZoVrVPN/hAg=="/>
         </item>
     </channel>
 </rss>
