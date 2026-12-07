@@ -38,6 +38,14 @@
     <description>Update feed for the Divergence Windows beta.</description>
     <language>en</language>
     <item>
+      <title>Divergence 1.0.1162.0</title>
+      <pubDate>Mon, 07 Dec 2026 20:38:06 +0000</pubDate>
+      <sparkle:version>1.0.1162.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.1162.0</sparkle:shortVersionString>
+      <description><![CDATA[Divergence for Windows now shares usage statistics, like the Mac app, and its menu has the same two switches: Send crash reports and Share usage statistics, both on unless you turn them off. Signing out now clears your account details from this PC, and it accepts no connections until you sign in again. The old shared log folder is removed. If an update can't finish, Setup now says so instead of reporting success. A PC still on a build from before October 25, 2026 will need to be paired again.]]></description>
+      <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/win-1.0.1162.0/DivergenceBetaSetup-2371e93.exe" length="29994944" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="EeJv3F/qbDyvSefOdI7Ezcqj4jyHCxp5FBTfIZiJxFh4IR3vFziC5ewyjaF2B/tmJxh7VcErutj93Lz8W1yxBg==" sparkle:installerArguments="/SILENT" />
+    </item>
+    <item>
       <title>Divergence 1.0.1149.0</title>
       <pubDate>Fri, 04 Dec 2026 01:57:40 +0000</pubDate>
       <sparkle:version>1.0.1149.0</sparkle:version>
