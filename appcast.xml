@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Mon, 07 Dec 2026 14:40:54 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>157</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 3b7de9c5.</p>
+<ul>
+<li>Clicking on a locked Mac's screen no longer freezes the session: if the password field loses focus, click it again and type your password (from a device allowed to unlock that Mac). macOS's Touch ID password prompts now work like its other password prompts: clicks always work, and typing works only from a device allowed to unlock that Mac.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-157/Divergence-1.5.1-157.dmg" length="13287751" type="application/octet-stream" sparkle:edSignature="kal9z2ZjVIGPUX4qFYBOHW8ifY6LZysszPDlY6JQMPhgIkU3kFTNYCFBMisQSvylyB9q9Id50UbafYWI99h9Dg=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Mon, 07 Dec 2026 11:05:24 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>156</sparkle:version>
@@ -29,22 +43,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-155/Divergence-1.5.1-155.dmg" length="13282074" type="application/octet-stream" sparkle:edSignature="53IVTy0MTIrt4B5ey3qJgUCOMmruCsTvMq2wBU5G2z5R3mV39RVku5z4v0b6+FrSUWrKRqovkL/T8uW0wIkrCA=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Thu, 03 Dec 2026 00:01:53 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>154</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 3f243d2e.</p>
-<ul>
-<li>Permissions now open in Divergence's own Settings, in front, from the welcome screen, the menu, the Dock and the Sharing card. Each permission has a link straight to where macOS grants it, and updates the moment you come back.</li>
-<li>Letting your devices type and click on this Mac is now one Accessibility switch. If you connect to a Mac that hasn't allowed control yet, Divergence tells you.</li>
-<li>Divergence no longer asks for your location, and no longer asks whether to check for updates: it checks on its own and still asks before installing.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-154/Divergence-1.5.1-154.dmg" length="13211003" type="application/octet-stream" sparkle:edSignature="3czPpemmSDXqsec+nyxR+xnguBqgFCzJAa2Xmbr1K/SfYmczxqug2Ccc/B/LPUz/t5mb8+GccMsRq5mcRLeFBQ=="/>
         </item>
     </channel>
 </rss>
