@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Mon, 07 Dec 2026 21:11:20 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>158</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code d1e8f531.</p>
+<ul>
+<li>If your Mac has more than one display, ending a session now puts your displays back the way you arranged them, with the menu bar and Dock on your main screen. Before, a second display could stay moved until Divergence quit.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-158/Divergence-1.5.1-158.dmg" length="13306492" type="application/octet-stream" sparkle:edSignature="GCG0ZGIktX8qm7qkWXVIaLH52M9WQeYoyRzEZLHNDVBgmM0U3oNLkykB2z8SivtcIqFAIDW+ow494uAk5ig/CA=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Mon, 07 Dec 2026 14:40:54 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>157</sparkle:version>
@@ -29,20 +43,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-156/Divergence-1.5.1-156.dmg" length="13286651" type="application/octet-stream" sparkle:edSignature="OTiobVtkm7yl5herm41xwYBPwkx3gvweFq49BsRJUO+K1CGybwc7ZG+KsQUoE03RqAJfdgPnHu2DzQXTcrknDA=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Thu, 03 Dec 2026 13:14:30 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>155</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 29f92bcc.</p>
-<ul>
-<li>Divergence now sends session statistics: how long sessions last, on which platform and build. They are linked to your account only by a one-way code, with no IP addresses or locations. You can turn this off in Settings. <a href="https://divergenceapp.com/privacy/#usage">Privacy policy</a></li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-155/Divergence-1.5.1-155.dmg" length="13282074" type="application/octet-stream" sparkle:edSignature="53IVTy0MTIrt4B5ey3qJgUCOMmruCsTvMq2wBU5G2z5R3mV39RVku5z4v0b6+FrSUWrKRqovkL/T8uW0wIkrCA=="/>
         </item>
     </channel>
 </rss>
