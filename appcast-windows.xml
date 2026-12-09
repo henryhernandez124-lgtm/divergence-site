@@ -38,6 +38,17 @@
     <description>Update feed for the Divergence Windows beta.</description>
     <language>en</language>
     <item>
+      <title>Divergence 1.0.1166.0</title>
+      <pubDate>Wed, 09 Dec 2026 03:06:40 +0000</pubDate>
+      <sparkle:version>1.0.1166.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.1166.0</sparkle:shortVersionString>
+      <description><![CDATA[- New setting, on by default: "Make the remote display your main display". While you're connected, the taskbar's notification area and new windows move to the screen you're viewing from, and everything goes back when you disconnect. Turn it off in Divergence's menu if someone uses this PC while you view it.
+- Viewing from a 1080p, 1440p or 4K monitor now gets a picture matched pixel for pixel. Before, it was scaled.
+- Signing out of Divergence now also ends a session in progress.
+- The "session started" notice stays on this PC's own screen, with a Disconnect button.]]></description>
+      <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/win-1.0.1166.0/DivergenceBetaSetup-9b8b0a2.exe" length="30067176" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="SKY+HQkpRYrfJxGRWVkHQ5eaMTHYbTBP7PhdkCDGLXvDLVJpDw28LiXPHLipzQ+mDnUtsO5wGIG6II8ISgnECg==" sparkle:installerArguments="/SILENT" />
+    </item>
+    <item>
       <title>Divergence 1.0.1162.0</title>
       <pubDate>Mon, 07 Dec 2026 20:38:06 +0000</pubDate>
       <sparkle:version>1.0.1162.0</sparkle:version>
