@@ -205,7 +205,11 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 </ul>
 <p>The iPad app does not send crash reports, does not use your location, does not track you across other companies' apps or websites, and shows no advertising. The Account sheet links to this policy.</p>
 <h3 id="windows">The Windows app</h3>
-<p><strong>[DRAFT: R7's Windows facts (section 7) owed: what the Windows app sends, where its crash dumps go, what they hold and how long they are kept, and whether Share usage statistics also turns off its connection reports]</strong></p>
+<p>Divergence's logs stay on the PC. Nothing reads them remotely.</p>
+<p>The user's own logs. The app and its background worker log in each user's own folder (%LOCALAPPDATA%\Divergence\logs), private to that user and capped at 256 MiB. The session lines are here: a peer's address, its device id and the session's times.</p>
+<p>The privileged logs. The background service, the installer and the elevated tools log in %ProgramData%\Divergence\syslogs. Only SYSTEM and administrators can change them; every user of the PC can read them. The service's lines there include the Windows account id (SID) of the user signed in at the PC, with the state of that user's two switches. The installer's log is there too. A trace written there before 1.0.1162.0 may still hold session lines from older builds (a peer's LAN address and device id) until the trace rotates it out: three 4 MB generations are kept.</p>
+<p>The old shared folder (%ProgramData%\Divergence\logs) is gone: the installer and each user's app empty and remove it, and as of 1.0.1162.0 nothing makes it again. The installer also removes the leftover %ProgramData%\Divergence\crash from 1.0.1068.0 and earlier.</p>
+<p>A PC that ran an installer from before 2026-10-26 had its old install log at %ProgramData%\Divergence\install.log, readable by every user of the PC. As of 1.0.1166.0 the installer deletes it.</p>
 <h3 id="logs">Server logs</h3>
 <p>Our servers keep logs of what they do so that we can keep them running and secure. These logs can include your account identifier and the first characters of a device's identifier when a device checks in, connection reports, and the address of a connection our relay refused. Our server logs are deleted after 14 days. Our hosting provider keeps daily backups of our servers, two at a time, so copies of a log are gone within 2 more days.</p>
 
