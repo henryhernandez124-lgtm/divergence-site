@@ -4,6 +4,22 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Sat, 12 Dec 2026 14:53:32 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>164</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code a5bbb2c1.</p>
+<ul>
+<li>Viewing a Mac from an ordinary monitor (1080p, 1440p or 4K at 100%) now gets a picture matched pixel for pixel, and 5K and larger displays get the largest size that stays smooth.</li>
+<li>Dragging the session window between screens now resizes the picture to fit each one, with no glimpse of the other computer's own screen, and the machine's card shows the new size, Windows computers included.</li>
+<li>Full screen on one display no longer hides the Dock and menu bar on your other displays.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-164/Divergence-1.5.1-164.dmg" length="13423883" type="application/octet-stream" sparkle:edSignature="JEjVFMxRs/TIU+jk0mUp87B/sdMJ1iyq1I3/XIe0/KeZfHwcyBaDcK1wYuw9RNwV6j3X4YbB7pWCl1iW4w09Ag=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Mon, 07 Dec 2026 21:11:20 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>158</sparkle:version>
@@ -29,20 +45,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-157/Divergence-1.5.1-157.dmg" length="13287751" type="application/octet-stream" sparkle:edSignature="kal9z2ZjVIGPUX4qFYBOHW8ifY6LZysszPDlY6JQMPhgIkU3kFTNYCFBMisQSvylyB9q9Id50UbafYWI99h9Dg=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 07 Dec 2026 11:05:24 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>156</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 29a07194.</p>
-<ul>
-<li>Typing into a password field on a Mac you're controlling no longer freezes the session: clicks and typing go through. macOS's own password prompts accept typing only from a device allowed to unlock that Mac. Clicks always work, so you can always choose Don't Allow.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-156/Divergence-1.5.1-156.dmg" length="13286651" type="application/octet-stream" sparkle:edSignature="OTiobVtkm7yl5herm41xwYBPwkx3gvweFq49BsRJUO+K1CGybwc7ZG+KsQUoE03RqAJfdgPnHu2DzQXTcrknDA=="/>
         </item>
     </channel>
 </rss>
