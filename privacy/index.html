@@ -84,12 +84,12 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <main class="legal">
 <div class="wrap">
 <h1>Privacy Policy</h1>
-<div class="updated">Last updated December 3, 2026</div>
+<div class="updated">Last updated December 12, 2026 <strong>[DRAFT: Henry sets the date when he publishes]</strong></div>
 
 <p>This Privacy Notice for HDZ Capital Group LLC (doing business as Divergence) ("<strong>we</strong>," "<strong>us</strong>," or "<strong>our</strong>"), describes how and why we might access, collect, store, use, and/or share ("<strong>process</strong>") your personal information when you use our services ("<strong>Services</strong>"), including when you:</p>
 <ul>
 <li>Visit our website at <a href="https://divergenceapp.com">https://divergenceapp.com</a> or any website of ours that links to this Privacy Notice</li>
-<li>Use Divergence. Divergence is a Mac-native remote desktop application, currently available as a free beta. This Privacy Policy covers information collected through our website at divergenceapp.com, including email addresses submitted to join the beta waitlist.</li>
+<li>Use Divergence. Divergence is a remote desktop application for Mac, iPad and Windows, currently available as a free beta. This Privacy Policy covers the Divergence apps, the servers they use, and our website at divergenceapp.com, including email addresses submitted to join the beta waitlist.</li>
 <li>Engage with us in other related ways, including any marketing or events</li>
 </ul>
 <p><strong>Questions or concerns?</strong> Reading this Privacy Notice will help you understand your privacy rights and choices. We are responsible for making decisions about how your personal information is processed. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at <a href="mailto:support@divergenceapp.com">support@divergenceapp.com</a>.</p>
@@ -98,7 +98,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p><strong><em>This summary provides key points from our Privacy Notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our table of contents below to find the section you are looking for.</em></strong></p>
 <p><strong>What personal information do we process?</strong> When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use.</p>
 <p><strong>Do we process any sensitive personal information?</strong> Some of the information may be considered "special" or "sensitive" in certain jurisdictions, for example your racial or ethnic origins, sexual orientation, and religious beliefs. We do not process sensitive personal information.</p>
-<p><strong>Do we collect any information from third parties?</strong> We do not collect any information from third parties.</p>
+<p><strong>Do we collect any information from third parties?</strong> Yes, when you sign in. You sign in to Divergence with your Google or Apple account, and Google or Apple gives us your name and email address through Clerk, the service that runs our sign-in. See <a href="#account">Your account</a>.</p>
 <p><strong>How do we process your information?</strong> We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so.</p>
 <p><strong>In what situations and with which parties do we share personal information?</strong> We may share information in specific situations and with specific third parties.</p>
 <p><strong>How do we keep your information safe?</strong> We have adequate organizational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information.</p>
@@ -133,9 +133,42 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 </ul>
 <p><strong>Sensitive Information.</strong> We do not process sensitive information.</p>
 <p>All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.</p>
-<p><strong>Connection region.</strong> When the Divergence app reports how a connection between your devices was set up, our server derives a coarse region, such as "Europe" or "South America", from the address the report connects from. We use it for capacity planning, and we do not store the address with the report. <a href="https://db-ip.com">IP Geolocation by DB-IP</a></p>
+<p><strong>The waitlist form.</strong> The beta waitlist form on our website is a Google Form, so the email address you enter there is received and stored by Google on our behalf.</p>
+<h3 id="account">Your account</h3>
+<p>To use the Divergence apps you sign in with your Google or Apple account. Sign-in is run for us by Clerk, Inc. ("Clerk"), which stores your Divergence account in the United States. When you sign in, Google or Apple gives Clerk your name and email address (if you use Apple's Hide My Email, Clerk receives the relay address Apple makes, not your own). The app reads your name and email address to show you which account you are signed in with.</p>
+<p>Clerk keeps, with your account:</p>
+<ul>
+<li>your name and email address, and which Google or Apple account you sign in with;</li>
+<li>an account identifier that Clerk assigns;</li>
+<li>for each time you sign in, the IP address you signed in from, the approximate location Clerk works out from it (city and country), the type of device and browser, and when it happened;</li>
+<li>the records of your devices described in <a href="#devices">Your devices</a>.</li>
+</ul>
+<p>We use this to let you sign in, to keep your devices connected to each other, and to protect your account. Clerk keeps it for as long as your account exists, and deletes it when you delete your account (see <a href="#request">section 14</a>).</p>
+<h3 id="devices">Your devices</h3>
+<p>Each device you sign in on registers itself with your account so that your other devices can find it and connect to it. Its record is stored with your account at Clerk and holds:</p>
+<ul>
+<li>the device's name (your computer's name, or your iPad's name), its type, and the version of the app;</li>
+<li>an identifier for the device: on a Mac, its hardware identifier; on an iPad, an identifier Apple assigns to our app on that iPad;</li>
+<li>the device's public key, which your other devices use to encrypt their connection to it;</li>
+<li>when the device was first and last seen, and its connection settings;</li>
+<li>for a Mac that shares its screen, its address on your local network (for example 192.168.1.20) and port, so that your other devices on the same network can reach it. An iPad does not share its screen and records no address.</li>
+</ul>
+<p>A Mac that shares its screen also reports its current state to our server, such as how busy its processor, memory and graphics are, its battery level and how long it has been running. We keep that in our server's memory only, to show it on your other devices, and never store it.</p>
+<p>A device's record is kept while that device is registered, and is updated each time the device checks in. It is deleted when you sign out on that device, when you remove the device from your account, or when you delete your account. When you remove a device, we keep a one-way code made from its key for up to 90 days, so that your other devices stop trusting it; the code cannot be turned back into the key.</p>
+<h3 id="relay">Connections between your devices</h3>
+<p>What you see, type and copy during a session goes directly between your devices, encrypted so that only your two devices can read it. We cannot see your screen, your keystrokes, your files or your clipboard.</p>
+<p>When your devices cannot reach each other directly, our relay server passes their encrypted traffic between them. The relay cannot read that traffic, and it does not store your IP address. It writes an address in its logs only when it refuses a connection, for example one that is malformed or over a limit; those logs are deleted after 14 days (see <a href="#logs">Server logs</a>).</p>
+<p>To help your devices connect directly, the app asks our address server which public address your device is seen from. The address server answers and does not store the address; it writes one in its logs only if it fails to send its answer.</p>
+<h3 id="connection">Connection reports</h3>
+<p>When your devices set up a connection, the app sends our server a report on how it went, so that we can find and fix connection problems and plan our servers' capacity. The same <strong>Share usage statistics</strong> switch that controls session summaries (see <a href="#usage">Usage information from the app</a>) turns these reports off. A report says:</p>
+<ul>
+<li>how the connection was set up and how it performed: the kind of network each device was on, which ways of connecting were tried and which worked, how long they took, and whether the picture froze;</li>
+<li>whether the device was sharing its screen or viewing another, its type, and the version of the app;</li>
+<li>a random code for your installation of the app, which changes every 30 days and is deleted when you sign out, and a short code taken from the identifier the two devices use to find each other on our relay.</li>
+</ul>
+<p>Our server adds a broad region, one of ten such as "North America" or "Europe", which it works out from the address the report comes from, and does not store the address. <a href="https://db-ip.com">IP Geolocation by DB-IP</a>. A report does not contain your name, your email address or your account identifier, but its codes identify your installation of the app, so we treat it as linked to you. Reports are kept in our server logs and deleted after 14 days.</p>
 <h3 id="usage">Usage information from the app</h3>
-<p>When you are signed in, the Divergence app sends our server a short summary of each session when the session ends. Both the device sharing its screen and the device viewing it send one. This is on unless you turn it off: in the app, open Settings, then General, and turn off <strong>Share usage statistics</strong>. When it is off, the app sends no summaries, keeps none on your device, and deletes any it has not yet sent.</p>
+<p>When you are signed in, the Divergence app sends our server a short summary of each session when the session ends. Both the device sharing its screen and the device viewing it send one. This is on unless you turn it off: on a Mac, open Settings, then General; on an iPad, tap the settings button, then turn off the switch in the Account sheet. Turn off <strong>Share usage statistics</strong>. When it is off, the app sends no summaries and no <a href="#connection">connection reports</a>, keeps no summaries on your device, and deletes any it has not yet sent.</p>
 <p>A summary says:</p>
 <ul>
 <li>when the session started and ended, and how long it lasted;</li>
@@ -149,7 +182,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p><strong>Your account.</strong> A summary is linked to your account only through a one-way code that our server computes from your account identifier, using a secret key that stays on our server. The summary does not contain your name, your email address or your account identifier.</p>
 <p><strong>No IP address or location.</strong> A summary does not include your IP address or your location, and we do not record either with it. Your device's connection to our server necessarily reveals its IP address, as any internet connection does, but our server does not store that address with the summary.</p>
 <p><strong>What we use it for.</strong> We use the summaries to count how many accounts use Divergence each day and each month, how many sessions they hold and for how long, by device type and app version. We do not sell this information or use it for advertising.</p>
-<p><strong>How long we keep it.</strong> Our server stores each summary once, in its usage database, and deletes it 35 days after receiving it. Our server's logs record only how many summaries arrived. The daily record of which coded accounts were active, and the session codes, are deleted after 35 days. After that we keep only totals, such as "120 accounts on Mac, version 1.5.1, held 300 sessions on this day", which are not linked to any account.</p>
+<p><strong>How long we keep it.</strong> Our server stores each summary once, in its usage database, and deletes it 35 days after receiving it. Our server's logs record only how many summaries arrived. The daily record of which coded accounts were active, and the session codes, are deleted after 35 days. After that we keep only totals, such as "120 accounts on Mac, version 1.5.1, held 300 sessions on this day", which are not linked to any account. If you delete your account, summaries we have already received are deleted on the same schedule, within 35 days.</p>
 <p><strong>Summaries not yet sent.</strong> If a summary cannot be sent when a session ends, the app keeps it on your device and sends it the next time you open the app while signed in. A summary older than 30 days is deleted unsent. Signing out, or turning off Share usage statistics, deletes any summaries not yet sent.</p>
 <p>If you are not signed in, no summary is sent.</p>
 <h3 id="crash">Crash reports from the Mac app</h3>
@@ -162,11 +195,27 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 </ul>
 <p>A crash report does not contain your name, your email address, your account, your IP address or a hardware identifier of your Mac. Sentry receives your IP address when the report arrives, as with any internet connection; we have set Sentry not to store it, and to discard the location it would otherwise derive from it.</p>
 <p>We use crash reports only to find and fix problems in Divergence. Sentry keeps each crash report for up to 90 days and then deletes it. The iPad app does not send crash reports.</p>
+<h3 id="ipad">The iPad app</h3>
+<p>The Divergence app for iPad views and controls your other computers; it does not share its own screen. It sends:</p>
+<ul>
+<li>your sign-in, through Clerk (see <a href="#account">Your account</a>);</li>
+<li>its device record, with no network address (see <a href="#devices">Your devices</a>);</li>
+<li>session summaries and connection reports, unless you turn off <strong>Share usage statistics</strong> in the Account sheet (tap the settings button);</li>
+<li>the encrypted session itself, to the computer you connect to, directly or through our relay.</li>
+</ul>
+<p>The iPad app does not send crash reports, does not use your location, does not track you across other companies' apps or websites, and shows no advertising. The Account sheet links to this policy.</p>
+<h3 id="windows">The Windows app</h3>
+<p><strong>[DRAFT: R7's Windows facts (section 7) owed: what the Windows app sends, where its crash dumps go, what they hold and how long they are kept, and whether Share usage statistics also turns off its connection reports]</strong></p>
+<h3 id="logs">Server logs</h3>
+<p>Our servers keep logs of what they do so that we can keep them running and secure. These logs can include your account identifier and the first characters of a device's identifier when a device checks in, connection reports, and the address of a connection our relay refused. Our server logs are deleted after 14 days. Our hosting provider keeps daily backups of our servers, two at a time, so copies of a log are gone within 2 more days.</p>
 
 <h2 id="infouse">2. How Do We Process Your Information?</h2>
 <p><strong><em>In Short: We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We process the personal information for the following purposes listed below. We may also process your information for other purposes only with your prior explicit consent.</em></strong></p>
 <p><strong>We process your personal information for a variety of reasons, depending on how you interact with our Services, including:</strong></p>
 <ul>
+<li><strong>To provide your account and connect your devices.</strong> We process your account, your sign-in records and your device records, described in <a href="#account">Your account</a> and <a href="#devices">Your devices</a>, so that you can sign in and your devices can find and connect to each other.</li>
+<li><strong>To make connections work.</strong> We process connection reports, described in <a href="#connection">Connection reports</a>, to find and fix connection problems and to plan our servers' capacity.</li>
+<li><strong>To keep our Services secure.</strong> We keep server logs, described in <a href="#logs">Server logs</a>, to run our servers and to protect them and your account from abuse.</li>
 <li><strong>To contact you about the beta.</strong> We process the email address you submit through our waitlist form so we can send you updates about the Divergence beta and respond to your inquiries.</li>
 <li><strong>To understand how Divergence is used.</strong> We process the session summaries described in <a href="#usage">Usage information from the app</a> to count how many accounts use Divergence, and how much, by device type and app version.</li>
 <li><strong>To save or protect an individual's vital interest.</strong> We may process your information when necessary to save or protect an individual's vital interest, such as to prevent harm.</li>
@@ -178,7 +227,8 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p>The General Data Protection Regulation (GDPR) and UK GDPR require us to explain the valid legal bases we rely on in order to process your personal information. As such, we may rely on the following legal bases to process your personal information:</p>
 <ul>
 <li><strong>Consent.</strong> We may process your information if you have given us permission (i.e., consent) to use your personal information for a specific purpose. You can withdraw your consent at any time.</li>
-<li><strong>Legitimate Interests.</strong> We may process your information when it is reasonably necessary to achieve our legitimate business interests, such as counting how many accounts use Divergence and how much (see <a href="#usage">Usage information from the app</a>). You can turn this off in the app's Settings at any time.</li>
+<li><strong>Performance of a Contract.</strong> We process your account, sign-in and device records because we need them to provide Divergence to you.</li>
+<li><strong>Legitimate Interests.</strong> We may process your information when it is reasonably necessary to achieve our legitimate business interests, such as counting how many accounts use Divergence and how much (see <a href="#usage">Usage information from the app</a>), making connections work (see <a href="#connection">Connection reports</a>), and keeping our servers secure (see <a href="#logs">Server logs</a>). You can turn off session summaries and connection reports in the app's Settings at any time.</li>
 <li><strong>Legal Obligations.</strong> We may process your information where we believe it is necessary for compliance with our legal obligations, such as to cooperate with a law enforcement body or regulatory agency, exercise or defend our legal rights, or disclose your information as evidence in litigation in which we are involved.</li>
 <li><strong>Vital Interests.</strong> We may process your information where we believe it is necessary to protect your vital interests or the vital interests of a third party, such as situations involving potential threats to the safety of any person.</li>
 </ul>
@@ -204,6 +254,15 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p><em><strong>In Short:</strong> We may share information in specific situations described in this section and/or with the following third parties.</em></p>
 <p>We may need to share your personal information in the following situations:</p>
 <p><strong>Business Transfers.</strong> We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</p>
+<p><strong>Service providers.</strong> These companies process information for us, only to provide their service to us:</p>
+<ul>
+<li><strong>Clerk, Inc.</strong> runs sign-in and stores your account, sign-in records and device records (see <a href="#account">Your account</a>).</li>
+<li><strong>Google and Apple</strong> sign you in when you choose them, and give Clerk your name and email address. Google also receives the email address you enter in our waitlist form, and serves the fonts our website uses.</li>
+<li><strong>Functional Software, Inc. (Sentry)</strong> receives crash reports from the Mac app (see <a href="#crash">Crash reports from the Mac app</a>).</li>
+<li><strong>Vultr</strong> runs the server in Miami, United States, that holds our server software, its usage database, its logs and their backups.</li>
+<li><strong>GitHub</strong> hosts our website, and so receives the address of your device when you visit it.</li>
+</ul>
+<p>We share with each of them only what its service needs, and they are required to protect it at least as well as this Privacy Notice describes. We do not sell your personal information, share it for advertising, or use it to track you across other companies' apps or websites.</p>
 
 <h2 id="cookies">5. Do We Use Cookies And Other Tracking Technologies?</h2>
 <p><em><strong>In Short:</strong> We may use cookies and other tracking technologies to collect and store your information.</em></p>
@@ -213,7 +272,15 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <h2 id="inforetain">6. How Long Do We Keep Your Information?</h2>
 <p><em><strong>In Short:</strong> We keep your information for as long as necessary to fulfill the purposes outlined in this Privacy Notice unless otherwise required by law.</em></p>
 <p>We will only keep your personal information for as long as it is necessary for the purposes set out in this Privacy Notice, unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements).</p>
-<p>Session summaries from the app are deleted 35 days after we receive them, as described in <a href="#usage">Usage information from the app</a>.</p>
+<p>In particular:</p>
+<ul>
+<li>your account and sign-in records are kept by Clerk until you delete your account;</li>
+<li>a device's record is kept while it is registered, and deleted when you sign out on it, remove it, or delete your account;</li>
+<li>session summaries are deleted 35 days after we receive them (see <a href="#usage">Usage information from the app</a>);</li>
+<li>connection reports and our other server logs are deleted after 14 days, and their copies in our hosting provider's daily backups within 2 more days (see <a href="#logs">Server logs</a>);</li>
+<li>crash reports are deleted by Sentry within 90 days (see <a href="#crash">Crash reports from the Mac app</a>);</li>
+<li>email addresses from the waitlist are kept until you ask us to delete them.</li>
+</ul>
 <p>When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.</p>
 
 <h2 id="infosafe">7. How Do We Keep Your Information Safe?</h2>
@@ -233,6 +300,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p><strong>Withdrawing your consent:</strong> If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us by using the contact details provided in the section "How can you contact us about this notice?" below. However, please note that this will not affect the lawfulness of the processing before its withdrawal nor, when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.</p>
 <p><strong>Opting out of marketing and promotional communications:</strong> You can unsubscribe from our marketing and promotional communications at any time by clicking on the unsubscribe link in the emails that we send, or by contacting us using the details provided below. You will then be removed from the marketing lists. However, we may still communicate with you — for example, to send you service-related messages that are necessary for the administration and use of your account, to respond to service requests, or for other non-marketing purposes.</p>
 <h3>Reviewing or deleting your information</h3>
+<p><strong>Deleting your account.</strong> You can delete your Divergence account in the app. On a Mac, open Settings, then Account; on an iPad, tap the settings button. Then choose <strong>Delete Account</strong> and confirm. This deletes your account at once, with your sign-in records and every device record. What remains is deleted on its own schedule: session summaries within 35 days, connection reports and server logs within 14 days (backups within 2 more), and crash reports, which are not linked to your account, within 90 days. You can also ask us to delete your account at <a href="mailto:support@divergenceapp.com">support@divergenceapp.com</a>.</p>
 <p>If you would like to review or delete the email address you submitted to us, please contact us at <a href="mailto:support@divergenceapp.com">support@divergenceapp.com</a> and we will delete it from our active records, subject to any information we may need to retain to prevent fraud, troubleshoot problems, assist with investigations, enforce our legal terms, and/or comply with applicable legal requirements.</p>
 <p><strong>Cookies and similar technologies:</strong> Most Web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove cookies and to reject cookies. If you choose to remove cookies or reject cookies, this could affect certain features or services of our Services. For further information, please see our Cookie Notice: <a href="https://divergenceapp.com/cookies">https://divergenceapp.com/cookies</a>.</p>
 <p>If you have questions or comments about your privacy rights, you may email us at <a href="mailto:support@divergenceapp.com">support@divergenceapp.com</a>.</p>
@@ -249,12 +317,12 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <thead><tr><th>Category</th><th>Examples</th><th>Collected</th></tr></thead>
 <tbody>
 <tr><td>A. Identifiers</td><td>Contact details, such as real name, alias, postal address, telephone or mobile contact number, unique personal identifier, online identifier, Internet Protocol address, email address, and account name</td><td>YES</td></tr>
-<tr><td>B. Personal information as defined in the California Customer Records statute</td><td>Name, contact information, education, employment, employment history, and financial information</td><td>NO</td></tr>
+<tr><td>B. Personal information as defined in the California Customer Records statute</td><td>Name, contact information, education, employment, employment history, and financial information</td><td>YES: your name and email address</td></tr>
 <tr><td>C. Protected classification characteristics under state or federal law</td><td>Gender, age, date of birth, race and ethnicity, national origin, marital status, and other demographic data</td><td>NO</td></tr>
 <tr><td>D. Commercial information</td><td>Transaction information, purchase history, financial details, and payment information</td><td>NO</td></tr>
 <tr><td>E. Biometric information</td><td>Fingerprints and voiceprints</td><td>NO</td></tr>
 <tr><td>F. Internet or other similar network activity</td><td>Browsing history, search history, online behavior, interest data, and interactions with our and other websites, applications, systems, and advertisements</td><td>YES</td></tr>
-<tr><td>G. Geolocation data</td><td>Device location</td><td>NO</td></tr>
+<tr><td>G. Geolocation data</td><td>Device location</td><td>YES, approximate only: the city and country of the IP address you sign in from, and a broad region for connection reports. We never use your device's location services.</td></tr>
 <tr><td>H. Audio, electronic, sensory, or similar information</td><td>Images and audio, video or call recordings created in connection with our business activities</td><td>NO</td></tr>
 <tr><td>I. Professional or employment-related information</td><td>Business contact details in order to provide you our Services at a business level or job title, work history, and professional qualifications if you apply for a job with us</td><td>NO</td></tr>
 <tr><td>J. Education Information</td><td>Student records and directory information</td><td>NO</td></tr>
@@ -269,7 +337,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <li>Facilitation in the delivery of our Services and to respond to your inquiries.</li>
 </ul>
 <h3>Sources of Personal Information</h3>
-<p>Learn more about the sources of personal information we collect in "What information do we collect?"</p>
+<p>We collect personal information from you (the waitlist form and messages you send us), from the Divergence apps on your devices, and from Google or Apple when you sign in with them. Learn more in "What information do we collect?"</p>
 <h3>How We Use and Share Personal Information</h3>
 <p>Learn more about how we use your personal information in the section, "How do we process your information?"</p>
 <p><strong>Will your information be shared with anyone else?</strong></p>
@@ -308,7 +376,7 @@ Miami, FL 33143<br/>
 United States</p>
 
 <h2 id="request">14. How Can You Review, Update, Or Delete The Data We Collect From You?</h2>
-<p>Based on the applicable laws of your country or state of residence in the US, you may have the right to request access to the personal information we collect from you, details about how we have processed it, correct inaccuracies, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law. To request to review, update, or delete your personal information, please visit: <a href="https://divergenceapp.com/privacy">https://divergenceapp.com/privacy</a>.</p>
+<p>Based on the applicable laws of your country or state of residence in the US, you may have the right to request access to the personal information we collect from you, details about how we have processed it, correct inaccuracies, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law. To delete your account and the information linked to it, use <strong>Delete Account</strong> in the app, as described in <a href="#privacyrights">section 9</a>. To request to review, update, or delete any other personal information, email us at <a href="mailto:support@divergenceapp.com">support@divergenceapp.com</a>.</p>
 
 <p class="attribution">This privacy policy was created using <a href="https://termly.io" target="_blank" rel="noopener">Termly's Privacy Policy Generator</a>.</p>
 </div>
