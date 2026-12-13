@@ -193,7 +193,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <li>the app's version, the macOS version, and your Mac's model, processor type, memory size, and language and region settings;</li>
 <li>a random code for your installation of the app, which changes every 30 days. The app also uses this code to group its reports on how connections were set up.</li>
 </ul>
-<p>A crash report does not contain your name, your email address, your account, your IP address or a hardware identifier of your Mac. Sentry receives your IP address when the report arrives, as with any internet connection; we have set Sentry not to store it, and to discard the location it would otherwise derive from it.</p>
+<p>A crash report does not contain your name, your email address, your account, your IP address or a hardware identifier of your Mac. Before storing a report, Sentry replaces the macOS user name in file paths. Sentry receives your IP address when the report arrives, as with any internet connection; we have set Sentry not to store it, and to discard the location it would otherwise derive from it.</p>
 <p>We use crash reports only to find and fix problems in Divergence. Sentry keeps each crash report for up to 90 days and then deletes it. The iPad app does not send crash reports.</p>
 <h3 id="ipad">The iPad app</h3>
 <p>The Divergence app for iPad views and controls your other computers; it does not share its own screen. It sends:</p>
@@ -210,6 +210,14 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <p>The privileged logs. The background service, the installer and the elevated tools log in %ProgramData%\Divergence\syslogs. Only SYSTEM and administrators can change them; every user of the PC can read them. The service's lines there include the Windows account id (SID) of the user signed in at the PC, with the state of that user's two switches. The installer's log is there too. A trace written there before 1.0.1162.0 may still hold session lines from older builds (a peer's LAN address and device id) until the trace rotates it out: three 4 MB generations are kept.</p>
 <p>The old shared folder (%ProgramData%\Divergence\logs) is gone: the installer and each user's app empty and remove it, and as of 1.0.1162.0 nothing makes it again. The installer also removes the leftover %ProgramData%\Divergence\crash from 1.0.1068.0 and earlier.</p>
 <p>A PC that ran an installer from before 2026-10-26 had its old install log at %ProgramData%\Divergence\install.log, readable by every user of the PC. As of 1.0.1166.0 the installer deletes it.</p>
+<h3 id="crash-windows">Crash reports on Windows</h3>
+<p>When a Divergence process crashes, a small monitor process writes a minidump of it. Nothing is sent at that moment: the minidump waits on the PC and is sent the next time that process, or the background service, starts. A minidump not sent within 30 days is deleted unsent.</p>
+<p><strong>What a minidump holds:</strong> the working memory (the stack) of each of the process's threads, with their registers; the list of loaded program files and their paths; the error that caused the crash; and the Windows version and processor type. It does not hold the rest of the program's memory, so open documents and copied text are not in it. A thread's working memory can still hold fragments of what it was handling at that moment, such as characters being typed (including a password typed at this PC's sign-in screen from another device) or part of a message being sent.</p>
+<p><strong>What goes with it:</strong> the app's version, the fact that it came from Windows, and the random installation code that changes every 30 days and is cleared at sign-out. No account, name, email address or hardware identifier.</p>
+<p><strong>Where it goes:</strong> Sentry (Functional Software, Inc.). Sentry uses the minidump to build a crash report (stack traces, the loaded program files and registers), then deletes the minidump without keeping it. Before storing the report, Sentry replaces the Windows user name in file paths. Sentry receives your IP address when the minidump arrives, as with any internet connection; we have set Sentry not to store it, and to discard the location it would otherwise derive from it.</p>
+<p><strong>How long we keep it:</strong> Sentry keeps each crash report for up to 90 days, then deletes it.</p>
+<p><strong>The switch:</strong> "Send crash reports" in Divergence's menu (the icon in the notification area), on by default, set separately by each user of the PC. Turning it off stops any upload at once, deletes every minidump waiting to be sent, and writes no new minidump for sending. The background service and the sign-in screen helper act for every user of the PC, so they send only while every user's switch is on.</p>
+<p><strong>Never sent:</strong> when the process that carries a session crashes, the background service also writes a full-memory dump on the PC for diagnosis. It never leaves the PC, only SYSTEM and administrators can read it, and the newest three are kept. Windows Error Reporting is switched off for Divergence.</p>
 <h3 id="logs">Server logs</h3>
 <p>Our servers keep logs of what they do so that we can keep them running and secure. These logs can include your account identifier and the first characters of a device's identifier when a device checks in, connection reports, and the address of a connection our relay refused. Our server logs are deleted after 14 days. Our hosting provider keeps daily backups of our servers, two at a time, so copies of a log are gone within 2 more days.</p>
 
@@ -262,7 +270,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <ul>
 <li><strong>Clerk, Inc.</strong> runs sign-in and stores your account, sign-in records and device records (see <a href="#account">Your account</a>).</li>
 <li><strong>Google and Apple</strong> sign you in when you choose them, and give Clerk your name and email address. Google also receives the email address you enter in our waitlist form, and serves the fonts our website uses.</li>
-<li><strong>Functional Software, Inc. (Sentry)</strong> receives crash reports from the Mac app (see <a href="#crash">Crash reports from the Mac app</a>).</li>
+<li><strong>Functional Software, Inc. (Sentry)</strong> receives crash reports from the Mac and Windows apps (see <a href="#crash">Crash reports from the Mac app</a> and <a href="#crash-windows">Crash reports on Windows</a>).</li>
 <li><strong>Vultr</strong> runs the server in Miami, United States, that holds our server software, its usage database, its logs and their backups.</li>
 <li><strong>GitHub</strong> hosts our website, and so receives the address of your device when you visit it.</li>
 </ul>
@@ -282,7 +290,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <li>a device's record is kept while it is registered, and deleted when you sign out on it, remove it, or delete your account;</li>
 <li>session summaries are deleted 35 days after we receive them (see <a href="#usage">Usage information from the app</a>);</li>
 <li>connection reports and our other server logs are deleted after 14 days, and their copies in our hosting provider's daily backups within 2 more days (see <a href="#logs">Server logs</a>);</li>
-<li>crash reports are deleted by Sentry within 90 days (see <a href="#crash">Crash reports from the Mac app</a>);</li>
+<li>crash reports are deleted by Sentry within 90 days (see <a href="#crash">Crash reports from the Mac app</a> and <a href="#crash-windows">Crash reports on Windows</a>), and a Windows minidump not sent within 30 days is deleted on the PC;</li>
 <li>email addresses from the waitlist are kept until you ask us to delete them.</li>
 </ul>
 <p>When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.</p>
