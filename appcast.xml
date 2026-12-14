@@ -4,6 +4,22 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Mon, 14 Dec 2026 16:11:45 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>169</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code e2a44918.</p>
+<ul>
+<li>Games that turn with the mouse, like Fortnite, now work when you view a Windows PC: Divergence locks the mouse to the game, and Alt+Tab, Escape or Control-Option-Command-L gives it back.</li>
+<li>More of your mouse reaches the other computer: right-button drags, the middle button, horizontal scrolling, and the back and forward buttons.</li>
+<li>Turning off Share usage statistics now also stops the connection reports Divergence sends when a session starts.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-169/Divergence-1.5.1-169.dmg" length="13530633" type="application/octet-stream" sparkle:edSignature="oun+08fDid5hfXo0FLCjtmSFPPDQBajf+RMK9EfcxQY361G/SjgF1EVSYimjOXSWyj9UXeCACAFtfe2CI5aNDg=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Sat, 12 Dec 2026 14:53:32 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>164</sparkle:version>
@@ -31,20 +47,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-158/Divergence-1.5.1-158.dmg" length="13306492" type="application/octet-stream" sparkle:edSignature="GCG0ZGIktX8qm7qkWXVIaLH52M9WQeYoyRzEZLHNDVBgmM0U3oNLkykB2z8SivtcIqFAIDW+ow494uAk5ig/CA=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 07 Dec 2026 14:40:54 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>157</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 3b7de9c5.</p>
-<ul>
-<li>Clicking on a locked Mac's screen no longer freezes the session: if the password field loses focus, click it again and type your password (from a device allowed to unlock that Mac). macOS's Touch ID password prompts now work like its other password prompts: clicks always work, and typing works only from a device allowed to unlock that Mac.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-157/Divergence-1.5.1-157.dmg" length="13287751" type="application/octet-stream" sparkle:edSignature="kal9z2ZjVIGPUX4qFYBOHW8ifY6LZysszPDlY6JQMPhgIkU3kFTNYCFBMisQSvylyB9q9Id50UbafYWI99h9Dg=="/>
         </item>
     </channel>
 </rss>
