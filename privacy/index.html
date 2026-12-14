@@ -207,6 +207,7 @@ footer .lockup .name{font-size:0.72rem;letter-spacing:0.5em;text-transform:upper
 <h3 id="logs-mac-ipad">Logs on the Mac and iPad</h3>
 <p>During a session, Divergence's log can record the names of modifier keys, Tab and Escape, with times; never letters, digits or symbols.</p>
 <h3 id="windows">The Windows app</h3>
+<p>During a session, Divergence's log on the PC can record the names of modifier keys, Tab and Escape, with times; never letters, digits or symbols.</p>
 <p>Divergence's logs stay on the PC. Nothing reads them remotely.</p>
 <p>The user's own logs. The app and its background worker log in each user's own folder (%LOCALAPPDATA%\Divergence\logs), private to that user and capped at 256 MiB. The session lines are here: a peer's address, its device id and the session's times.</p>
 <p>The privileged logs. The background service, the installer and the elevated tools log in %ProgramData%\Divergence\syslogs. Only SYSTEM and administrators can change them; every user of the PC can read them. The service's lines there include the Windows account id (SID) of the user signed in at the PC, with the state of that user's two switches. The installer's log is there too. A trace written there before 1.0.1162.0 may still hold session lines from older builds (a peer's LAN address and device id) until the trace rotates it out: three 4 MB generations are kept.</p>
