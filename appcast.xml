@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Tue, 15 Dec 2026 15:59:44 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>172</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 21a54a2a.</p>
+<ul>
+<li>Fixes a problem in 171: a session could end with "Couldn't show the picture" a few seconds after a moment of lost video, while the shared screen wasn't changing.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-172/Divergence-1.5.1-172.dmg" length="13720548" type="application/octet-stream" sparkle:edSignature="fgEZ03ZNAHfUcV1sf8ioFBgT+x8KoHxRO13D4c1FCLIEOcyv4U21e3MH5H4dHjITwhKYm2pukYf6O8aVNP1PCA=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Mon, 14 Dec 2026 19:10:09 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>170</sparkle:version>
@@ -32,22 +46,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-169/Divergence-1.5.1-169.dmg" length="13530633" type="application/octet-stream" sparkle:edSignature="oun+08fDid5hfXo0FLCjtmSFPPDQBajf+RMK9EfcxQY361G/SjgF1EVSYimjOXSWyj9UXeCACAFtfe2CI5aNDg=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Sat, 12 Dec 2026 14:53:32 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>164</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code a5bbb2c1.</p>
-<ul>
-<li>Viewing a Mac from an ordinary monitor (1080p, 1440p or 4K at 100%) now gets a picture matched pixel for pixel, and 5K and larger displays get the largest size that stays smooth.</li>
-<li>Dragging the session window between screens now resizes the picture to fit each one, with no glimpse of the other computer's own screen, and the machine's card shows the new size, Windows computers included.</li>
-<li>Full screen on one display no longer hides the Dock and menu bar on your other displays.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-164/Divergence-1.5.1-164.dmg" length="13423883" type="application/octet-stream" sparkle:edSignature="JEjVFMxRs/TIU+jk0mUp87B/sdMJ1iyq1I3/XIe0/KeZfHwcyBaDcK1wYuw9RNwV6j3X4YbB7pWCl1iW4w09Ag=="/>
         </item>
     </channel>
 </rss>
