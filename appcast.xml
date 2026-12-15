@@ -4,6 +4,21 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Mon, 14 Dec 2026 19:10:09 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>170</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 4ece3043.</p>
+<ul>
+<li>Let one new device pair with your Mac when nobody is there to approve it: in Settings &gt; Sharing, choose Pre-approve One New Device. It works once, within 7 days, for a device signed in to your account, and your Mac shows a notice when it is used.</li>
+<li>If your keyboard or mouse stops reaching the other computer, Divergence's log on your Mac now records why: whether the session window had the keyboard, how many inputs were sent, and whether the other Mac still allowed them.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-170/Divergence-1.5.1-170.dmg" length="13585029" type="application/octet-stream" sparkle:edSignature="gGzH4fIjumMhajN/+Yi99BRdn4zANFB8JMMNF3enJJK08XpHwIUUpQ4/SWj6J61+GNbt/BrR5jpftDNHObhTCg=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Mon, 14 Dec 2026 16:11:45 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>169</sparkle:version>
@@ -33,20 +48,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-164/Divergence-1.5.1-164.dmg" length="13423883" type="application/octet-stream" sparkle:edSignature="JEjVFMxRs/TIU+jk0mUp87B/sdMJ1iyq1I3/XIe0/KeZfHwcyBaDcK1wYuw9RNwV6j3X4YbB7pWCl1iW4w09Ag=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 07 Dec 2026 21:11:20 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>158</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code d1e8f531.</p>
-<ul>
-<li>If your Mac has more than one display, ending a session now puts your displays back the way you arranged them, with the menu bar and Dock on your main screen. Before, a second display could stay moved until Divergence quit.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-158/Divergence-1.5.1-158.dmg" length="13306492" type="application/octet-stream" sparkle:edSignature="GCG0ZGIktX8qm7qkWXVIaLH52M9WQeYoyRzEZLHNDVBgmM0U3oNLkykB2z8SivtcIqFAIDW+ow494uAk5ig/CA=="/>
         </item>
     </channel>
 </rss>
