@@ -4,6 +4,20 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Tue, 22 Dec 2026 00:48:32 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>173</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code c2e5d13e.</p>
+<ul>
+<li>Fixes a problem since 144: closing a session window on a Mac took that Mac off the relay, so your other devices could not reach it from outside its own network until Divergence was restarted.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-173/Divergence-1.5.1-173.dmg" length="13720772" type="application/octet-stream" sparkle:edSignature="5QuO5I1eFnoMVHeuMFWldcmJiC4E5sjMhcEzMDZmjPLriMAdNUA9qdUJsOfoTAsTdMosvrbm4sWzyt0Deb5XCA=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Tue, 15 Dec 2026 15:59:44 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>172</sparkle:version>
@@ -30,22 +44,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-170/Divergence-1.5.1-170.dmg" length="13585029" type="application/octet-stream" sparkle:edSignature="gGzH4fIjumMhajN/+Yi99BRdn4zANFB8JMMNF3enJJK08XpHwIUUpQ4/SWj6J61+GNbt/BrR5jpftDNHObhTCg=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 14 Dec 2026 16:11:45 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>169</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code e2a44918.</p>
-<ul>
-<li>Games that turn with the mouse, like Fortnite, now work when you view a Windows PC: Divergence locks the mouse to the game, and Alt+Tab, Escape or Control-Option-Command-L gives it back.</li>
-<li>More of your mouse reaches the other computer: right-button drags, the middle button, horizontal scrolling, and the back and forward buttons.</li>
-<li>Turning off Share usage statistics now also stops the connection reports Divergence sends when a session starts.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-169/Divergence-1.5.1-169.dmg" length="13530633" type="application/octet-stream" sparkle:edSignature="oun+08fDid5hfXo0FLCjtmSFPPDQBajf+RMK9EfcxQY361G/SjgF1EVSYimjOXSWyj9UXeCACAFtfe2CI5aNDg=="/>
         </item>
     </channel>
 </rss>
