@@ -38,6 +38,14 @@
     <description>Update feed for the Divergence Windows beta.</description>
     <language>en</language>
     <item>
+      <title>Divergence 1.0.1226.0</title>
+      <pubDate>Thu, 24 Dec 2026 04:24:34 +0000</pubDate>
+      <sparkle:version>1.0.1226.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.1226.0</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Better mouse support for games: with a mouse on the device you're viewing from, games that turn the camera with the mouse can now turn all the way round, and all five mouse buttons work. Your Divergence app on that device needs to be up to date.</li><li>Connecting from outside your home is more reliable, and more often direct.</li><li>At the Windows sign-in screen, a device on your network that starts connecting and then goes quiet no longer keeps other devices from connecting.</li><li>"Share usage statistics" now also covers connection reports, and crash reports still waiting to be sent are deleted after 30 days.</li></ul>]]></description>
+      <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/win-1.0.1226.0/DivergenceBetaSetup-c4e74ca.exe" length="30220488" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="PHK5xl/bhzLmluOyFCuQ/pq1KVP86WTlWF2CJ3zwshLvl+wqx4a3EwZ2toZo0RGh2kJkpn8hjzNH7xf3s0t5Aw==" sparkle:installerArguments="/SILENT" />
+    </item>
+    <item>
       <title>Divergence 1.0.1166.0</title>
       <pubDate>Wed, 09 Dec 2026 03:06:40 +0000</pubDate>
       <sparkle:version>1.0.1166.0</sparkle:version>
