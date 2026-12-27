@@ -4,6 +4,22 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Sun, 27 Dec 2026 11:56:36 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>176</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code e56ebddf.</p>
+<ul>
+<li>If your network drops during a session, the session now waits for it and comes back by itself, picture included. While there is no network it says "Waiting for a network connection".</li>
+<li>Signing out of Divergence on a Mac now ends any session with that Mac right away, and nobody can connect to it again until you sign back in.</li>
+<li>When a connection can't be made, you're back at your computers with the reason, instead of waiting on a connecting screen.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-176/Divergence-1.5.1-176.dmg" length="14021140" type="application/octet-stream" sparkle:edSignature="jVt5jRvSmpP32Jnarh/Bj2fr55K/6l34FDMFapJfu3vsGvOMklF/dfFbkp8E3kFfbZTfjO1W3TVTn0JncS+jBQ=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Wed, 23 Dec 2026 23:29:28 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>174</sparkle:version>
@@ -31,20 +47,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-173/Divergence-1.5.1-173.dmg" length="13720772" type="application/octet-stream" sparkle:edSignature="5QuO5I1eFnoMVHeuMFWldcmJiC4E5sjMhcEzMDZmjPLriMAdNUA9qdUJsOfoTAsTdMosvrbm4sWzyt0Deb5XCA=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Tue, 15 Dec 2026 15:59:44 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>172</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code 21a54a2a.</p>
-<ul>
-<li>Fixes a problem in 171: a session could end with "Couldn't show the picture" a few seconds after a moment of lost video, while the shared screen wasn't changing.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-172/Divergence-1.5.1-172.dmg" length="13720548" type="application/octet-stream" sparkle:edSignature="fgEZ03ZNAHfUcV1sf8ioFBgT+x8KoHxRO13D4c1FCLIEOcyv4U21e3MH5H4dHjITwhKYm2pukYf6O8aVNP1PCA=="/>
         </item>
     </channel>
 </rss>
