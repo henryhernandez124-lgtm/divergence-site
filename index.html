@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Divergence — Unleashing your MacBook · control a Mac or Windows PC, anywhere</title>
-<meta name="description" content="Control your Windows PC — or another Mac — from your MacBook. Sign in on each computer and approve the connection once; its desktop streams to you, end-to-end encrypted. Divergence runs the relay for you." />
+<title>Divergence — Unleashing your MacBook</title>
+<meta name="description" content="Your Mac becomes another Mac or a Windows PC: the whole desktop, built to fit your screen, end-to-end encrypted. Free while in beta." />
 <link rel="canonical" href="https://divergenceapp.com/" />
 <!-- Site icon — the mark Google shows beside the search result, and the browser
      tab icon. Same artwork as the shipped macOS app icon. Root-relative so the
@@ -18,12 +18,12 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://divergenceapp.com/" />
 <meta property="og:title" content="Unleashing your MacBook." />
-<meta property="og:description" content="Your MacBook, unleashed beyond itself — reach another Mac or a Windows PC as if it were the machine in front of you. End-to-end encrypted. Divergence runs the relay for you." />
+<meta property="og:description" content="Your Mac becomes another Mac or a Windows PC: the whole desktop, built to fit your screen, end-to-end encrypted. Free while in beta." />
 <meta property="og:image" content="https://divergenceapp.com/assets/og-card.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@divergenceapp" />
 <meta name="twitter:title" content="Unleashing your MacBook." />
-<meta name="twitter:description" content="Your MacBook, unleashed beyond itself — reach another Mac or a Windows PC as if it were the machine in front of you. End-to-end encrypted. Divergence runs the relay for you." />
+<meta name="twitter:description" content="Your Mac becomes another Mac or a Windows PC: the whole desktop, built to fit your screen, end-to-end encrypted. Free while in beta." />
 <meta name="twitter:image" content="https://divergenceapp.com/assets/og-card.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -466,7 +466,7 @@ animation:rise 1.05s var(--ease) forwards;
 </svg>
 <div class="wordmark reveal d2">Divergence</div>
 <h1 class="reveal d3">Unleashing your MacBook.</h1>
-<p class="sub reveal d4">Your MacBook, no longer limited to itself. Reach another Mac — or a Windows PC — as if it were the machine in front of you: its desktop, sized to your screen, in a window or full screen. Sign in on both and approve the connection once on the far computer. End-to-end encrypted; when the two can't connect directly, Divergence's relay carries the encrypted stream.</p>
+<p class="sub reveal d4">Your laptop doesn't view your desktop. It becomes it. Reach another Mac or a Windows PC and get the whole machine, edge to edge, built to fit the screen in front of you. Pair in seconds. Encrypted end to end.</p>
 <form class="signup reveal d5" id="accessForm"
       action="https://docs.google.com/forms/d/e/1FAIpQLSeTF_SsNkDakEMvyhDyikStveg8rNuT6QUClSN9Xz0tKnuiUw/formResponse"
       method="POST" target="hidden_iframe">
@@ -476,29 +476,20 @@ animation:rise 1.05s var(--ease) forwards;
 <div class="form-note reveal d5">Free while in beta</div>
 <div class="form-thanks reveal d5" id="formThanks">Thank you — you're on the list. We'll be in touch.</div>
 <div class="showcase reveal d6">
-<!-- The Mac-to-Mac demo first; the second frame is the Mac-to-Windows slot. -->
+<!-- The Mac-to-Mac demo. -->
 <div class="media">
 <video src="assets/hero-demo.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Divergence demo: connect from one Mac to another, then disconnect"></video>
 </div>
-<div class="media-caption">One Mac's desktop, viewed and controlled from another</div>
-<div class="media" style="margin-top:clamp(1.6rem,3vw,2.4rem);">
-<div class="placeholder">
-<div class="glyph"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></div>
-Mac &rarr; Windows
-</div>
-<div class="frameline"><span class="live"><span class="pulse"></span>Mac &rarr; Windows</span><span>End-to-end encrypted</span></div>
-</div>
-<div class="media-caption">Your MacBook, controlling a Windows PC</div>
+<div class="media-caption">One Mac, driving another</div>
 </div>
 </div>
 <div class="metastrip reveal d7" style="width:100%;align-self:stretch;">
 <div class="row">
 <span class="metaitem live"><span class="pulse"></span>Mac &amp; Windows</span>
-<span class="metaitem">Direct when possible</span>
-<span class="metaitem">Relay included</span>
+<span class="metaitem">Built for your screen</span>
 <span class="metaitem">End-to-end encrypted</span>
-<span class="metaitem">Cross-NAT</span>
-<span class="metaitem">Approve once</span>
+<span class="metaitem">Direct when possible</span>
+<span class="metaitem">Pair in seconds</span>
 <span class="metaitem">Native on both ends</span>
 </div>
 </div>
@@ -507,23 +498,24 @@ Mac &rarr; Windows
 <div class="wrap">
 <div class="caphead obs">
 <div class="eyebrow">What it is, today</div>
-<h2>A remote desktop that disappears — the picture is native, the machine on the far end can be a Mac or a Windows PC, and the relay between them can't read what it carries.</h2>
+<h2>A remote desktop that disappears.</h2>
+<p style="margin-top:1.1rem;font-size:clamp(1rem,1.4vw,1.12rem);line-height:1.66;color:var(--muted-strong);">No letterboxing. No settings. The far computer reshapes itself to fit your screen, so what you see is the real desktop, not a picture of one.</p>
 </div>
 <div class="capgrid obs">
 <div class="cap">
 <div class="idx">01</div>
-<h3>Boundless native picture</h3>
-<p>HEVC between Macs, H.264 from a Windows PC, decoded by VideoToolbox and drawn with Metal without copying the frame. A Mac you connect to builds a display at your screen's size and scale. Use it in a window, or full screen with no window chrome, and switch between the far computer's displays.</p>
+<h3>Built for your screen</h3>
+<p>Divergence builds a display on the far computer at your screen's exact size and shape, automatically. Sharp, edge to edge, nothing to configure.</p>
 </div>
 <div class="cap">
 <div class="idx">02</div>
-<h3>Pair once, anywhere</h3>
-<p>Sign in to the same account on each device and your computers appear in the list. The first time you connect, both screens show a six-digit code: check that they match, then choose Allow on the far computer. It works from the same network or across the internet.</p>
+<h3>Pair in seconds</h3>
+<p>Sign in on both, tap the machine, confirm the code, and you're in. Every machine you've paired shows up wherever you are.</p>
 </div>
 <div class="cap">
 <div class="idx">03</div>
-<h3>A relay that can't read it</h3>
-<p>When your two devices can't reach each other directly, the session goes through a relay. Divergence runs the relay for you; running your own is planned. It forwards encrypted bytes it can't read, holds no session key, and bridges NATs without a VPN.</p>
+<h3>Private and fast</h3>
+<p>Direct whenever it can be, across the room or across the internet. Divergence's encrypted relay when it can't. Everything is encrypted end to end: not even our relay can see your screen, your keystrokes or your files. A self-hosted relay option is coming soon.</p>
 </div>
 </div>
 </div>
@@ -531,8 +523,8 @@ Mac &rarr; Windows
 <section class="how">
 <div class="wrap">
 <div class="howhead obs">
-<div class="eyebrow">How it actually works</div>
-<h2>Two machines and, when they need it, a relay. The relay in the middle holds no key and can't read what passes through it.</h2>
+<div class="eyebrow">How it works</div>
+<h2>Two machines. One desktop.</h2>
 </div>
 <div class="diagram obs">
 <div class="dnode">
@@ -541,7 +533,7 @@ Mac &rarr; Windows
 <circle class="canopy" cx="176" cy="78" r="28"/><circle class="base" cx="120" cy="132" r="32"/>
 </svg>
 <div class="dlabel">Your Mac</div>
-<div class="dsub">Decrypt &middot; decode<br/>render</div>
+<div class="dsub">Decode &middot; render</div>
 </div>
 <div class="dconn"><span class="seg"></span><span class="pulse"></span><span class="seg"></span></div>
 <div class="dnode relay">
@@ -550,7 +542,7 @@ Mac &rarr; Windows
 <circle class="canopy" cx="176" cy="78" r="28"/><circle class="base" cx="120" cy="132" r="32"/>
 </svg>
 <div class="dlabel">The relay</div>
-<div class="dsub">Forwards ciphertext<br/>holds no key</div>
+<div class="dsub">Only when needed<br/>can't read a byte</div>
 </div>
 <div class="dconn"><span class="seg"></span><span class="pulse"></span><span class="seg"></span></div>
 <div class="dnode">
@@ -559,18 +551,17 @@ Mac &rarr; Windows
 <circle class="canopy" cx="176" cy="78" r="28"/><circle class="base" cx="120" cy="132" r="32"/>
 </svg>
 <div class="dlabel">Mac or Windows</div>
-<div class="dsub">Capture &middot; encode<br/>encrypt</div>
+<div class="dsub">Capture &middot; encode</div>
 </div>
 </div>
 <div class="spec obs">
-<div class="specitem"><div class="k">Video</div><div class="v">HEVC between Macs, H.264 with Windows — VideoToolbox on Mac, NVENC on Windows — drawn zero-copy on Metal.</div></div>
-<div class="specitem"><div class="k">Capture</div><div class="v">ScreenCaptureKit on the Mac, from a display built at your screen's size and scale; a streamed virtual display on Windows. One display at a time.</div></div>
-<div class="specitem"><div class="k">Encryption</div><div class="v">Noise&nbsp;XX + ChaCha20-Poly1305, end to end. The relay never holds a key.</div></div>
-<div class="specitem"><div class="k">Transport</div><div class="v">Direct on the same network. Otherwise through the relay over TCP, with video moving to a direct UDP path when one can be opened — chosen automatically.</div></div>
-<div class="specitem"><div class="k">Trust</div><div class="v">Each computer's key is confirmed when you approve it: a six-digit code on both screens, then Allow. A key that doesn't match later is refused.</div></div>
-<div class="specitem"><div class="k">Stack</div><div class="v">Native on both ends — Swift&nbsp;+&nbsp;Metal on Mac, Direct2D&nbsp;+&nbsp;NVENC on Windows.</div></div>
+<div class="specitem"><div class="k">Display</div><div class="v">A virtual display built to your screen, automatically.</div></div>
+<div class="specitem"><div class="k">Video</div><div class="v">Hardware-accelerated, drawn natively with Metal.</div></div>
+<div class="specitem"><div class="k">Connection</div><div class="v">Direct on your network. Direct across the internet when possible. Encrypted relay when not.</div></div>
+<div class="specitem"><div class="k">Encryption</div><div class="v">Noise protocol + ChaCha20-Poly1305, end to end.</div></div>
+<div class="specitem"><div class="k">Pairing</div><div class="v">Approve each machine once with a matching code. Unknown keys never get in.</div></div>
+<div class="specitem"><div class="k">Stack</div><div class="v">Native on both ends: Swift and Metal on Mac, native hardware capture and encoding on Windows.</div></div>
 </div>
-<p style="margin-top:clamp(1.4rem,2.4vw,2rem);font-family:var(--mono);font-size:0.6rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);">Windows hosts require an NVIDIA GPU (NVENC) during beta.</p>
 </div>
 </section>
 </main>
