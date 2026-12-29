@@ -4,6 +4,22 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Mon, 28 Dec 2026 21:55:19 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>177</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code c6e3d5ba.</p>
+<ul>
+<li>Connecting from another network is quicker. If your computer can't be reached directly right away, Divergence tries through its servers as well and takes whichever answers first.</li>
+<li>When the other computer is installing an update, Divergence says so and reconnects by itself once that computer is back.</li>
+<li>"Isn't connected to the internet" now appears only when this Mac has no network. If the network you're on can't reach Divergence's servers, it says that instead.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-177/Divergence-1.5.1-177.dmg" length="14113308" type="application/octet-stream" sparkle:edSignature="0+3vTar1OostUKMfwmtz7W6TlS14V4FpkYipWR3fq3ALXfxnqopUFtgLpL1Zd/Fu1Fn32ZAscdNSx586/zspCg=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Sun, 27 Dec 2026 11:56:36 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>176</sparkle:version>
@@ -33,20 +49,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-174/Divergence-1.5.1-174.dmg" length="13866324" type="application/octet-stream" sparkle:edSignature="pTzwfbHjj/UiL6I785rBAkiYpqVMmghEEyUdHaZbQ+OubQ4MbFT/Yqd8Cm20eZIugJiqI5zkIQENBMNmjnUCDQ=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Tue, 22 Dec 2026 00:48:32 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>173</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code c2e5d13e.</p>
-<ul>
-<li>Fixes a problem since 144: closing a session window on a Mac took that Mac off the relay, so your other devices could not reach it from outside its own network until Divergence was restarted.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-173/Divergence-1.5.1-173.dmg" length="13720772" type="application/octet-stream" sparkle:edSignature="5QuO5I1eFnoMVHeuMFWldcmJiC4E5sjMhcEzMDZmjPLriMAdNUA9qdUJsOfoTAsTdMosvrbm4sWzyt0Deb5XCA=="/>
         </item>
     </channel>
 </rss>
