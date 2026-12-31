@@ -38,6 +38,14 @@
     <description>Update feed for the Divergence Windows beta.</description>
     <language>en</language>
     <item>
+      <title>Divergence 1.0.1377.0</title>
+      <pubDate>Thu, 31 Dec 2026 21:21:46 +0000</pubDate>
+      <sparkle:version>1.0.1377.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.1377.0</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Video is clearer when a session goes through Divergence's relay. Films at 24 or 30 pictures a second now get the full quality the relay allows.</li><li>On a connection that can carry it, the picture through the relay is now sharper, above all in video and while things move.</li><li>Through the relay, a page that stays still now becomes sharp by itself.</li><li>If Divergence's icon crashes on your PC, your session goes on, the PC stays reachable and the icon starts again by itself. Until it is back, a message on the PC's screen shows who is connected.</li><li>If a direct connection goes silent, the picture now moves to the relay after 7 seconds instead of 13.</li><li>"Remove from account" is now sent again until your account has taken it, even if your PC was offline.</li><li>Unpairing a device now also ends its permission to unlock your PC.</li></ul>]]></description>
+      <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/win-1.0.1377.0/DivergenceBetaSetup-12cf2e9.exe" length="30570096" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="XPB/Xg7hmUuimHA5Yc/h1+9Q5RG9/Wqx+fANd5atjpyinnLzCKJAbkVgVYyHXBp/w7KkBg/WkIMHKEOGt/eUAg==" sparkle:installerArguments="/SILENT" />
+    </item>
+    <item>
       <title>Divergence 1.0.1306.0</title>
       <pubDate>Tue, 29 Dec 2026 02:41:48 +0000</pubDate>
       <sparkle:version>1.0.1306.0</sparkle:version>
