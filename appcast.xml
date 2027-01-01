@@ -4,6 +4,22 @@
         <title>Divergence</title>
         <item>
             <title>1.5.1</title>
+            <pubDate>Thu, 31 Dec 2026 20:39:58 -0500</pubDate>
+            <link>https://divergenceapp.com/</link>
+            <sparkle:version>178</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beta build, made from code 302dec03.</p>
+<ul>
+<li>When you view this Mac through Divergence's servers, the picture now adjusts to what your connection can carry. On a slow connection it moves more smoothly and stays closer to live.</li>
+<li>In those sessions the picture also sharpens by itself once the screen stops changing, so text is easier to read.</li>
+<li>If a direct connection to this Mac is too weak for the picture, the session moves to Divergence's servers by itself and carries on.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-178/Divergence-1.5.1-178.dmg" length="14267074" type="application/octet-stream" sparkle:edSignature="CimDNUwDm/74DhJxMtvK3af3SJy2W8JbpZ/M2NToDNplYrtg3WqYOnJxzrS/H695tFgQt2dVi/ex+Yzb8m/tDg=="/>
+        </item>
+        <item>
+            <title>1.5.1</title>
             <pubDate>Mon, 28 Dec 2026 21:55:19 -0500</pubDate>
             <link>https://divergenceapp.com/</link>
             <sparkle:version>177</sparkle:version>
@@ -33,22 +49,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-176/Divergence-1.5.1-176.dmg" length="14021140" type="application/octet-stream" sparkle:edSignature="jVt5jRvSmpP32Jnarh/Bj2fr55K/6l34FDMFapJfu3vsGvOMklF/dfFbkp8E3kFfbZTfjO1W3TVTn0JncS+jBQ=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Wed, 23 Dec 2026 23:29:28 -0500</pubDate>
-            <link>https://divergenceapp.com/</link>
-            <sparkle:version>174</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Beta build, made from code ff201517.</p>
-<ul>
-<li>Direct connections from a Mac to a Windows PC are steadier: the Mac tells the PC as soon as the direct path is up, and a short burst of picture through the relay is no longer taken as the direct path failing.</li>
-<li>A Mac that hosts now reconnects to the relay by itself if its relay connection goes missing while it waits for a viewer.</li>
-<li>Closing a session window, or quitting, now stops that session's connection attempts, as Disconnect does.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/henryhernandez124-lgtm/divergence-releases/releases/download/v1.5.1-174/Divergence-1.5.1-174.dmg" length="13866324" type="application/octet-stream" sparkle:edSignature="pTzwfbHjj/UiL6I785rBAkiYpqVMmghEEyUdHaZbQ+OubQ4MbFT/Yqd8Cm20eZIugJiqI5zkIQENBMNmjnUCDQ=="/>
         </item>
     </channel>
 </rss>
